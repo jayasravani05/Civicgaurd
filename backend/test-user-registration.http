@@ -1,0 +1,39 @@
+### 🧪 TEST USER REGISTRATION - Click "Send Request" below
+### This will create a user in your MongoDB database
+
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Doe", 
+  "email": "testuser123@example.com",
+  "password": "TestPass123!",
+  "phone": "+1234567890",
+  "role": "citizen",
+  "location": {
+    "address": "123 Test Street",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "zipCode": "400001"
+  }
+}
+
+### 🧪 TEST ANOTHER USER - Different email
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Smith",
+  "email": "jane.smith@example.com", 
+  "password": "SecurePass456!",
+  "phone": "+1234567891",
+  "role": "citizen",
+  "location": {
+    "address": "456 Another Street",
+    "city": "Delhi",
+    "state": "Delhi",
+    "zipCode": "110001"
+  }
+}
